@@ -1,59 +1,70 @@
-# 👋 Hello, I'm BretzelCoder!
-
-### 👨‍💻 VP of Engineering & Software Craftsmanship Lover
+# 👋 Hello, I'm Jean-Luc (BretzelCoder)
+ 
+### 👨‍💻 Engineering Leader & Software Craftsmanship Lover
 > "Still shipping code — because architecture decisions age badly when you stop."
-
-I lead engineering teams, and I keep writing code, exploring new architectures and hacking on side projects. Staying hands-on is what keeps my technical judgement honest. This profile is my digital playground.
-
+ 
+I spent 25+ years leading engineering in enterprise software, most recently as VP of Engineering at QAD, and I keep writing code, exploring new architectures and hacking on side projects. Staying hands-on is what keeps my technical judgement honest. This profile is my digital playground.
+ 
+🟢 **Available immediately** for VP of Engineering, CTO, or Head of R&D roles · Alsace (Strasbourg–Basel) · hybrid, remote, or travel across France, Switzerland, and EMEA.
+ 
 ---
-
-### 🧭 What I do
-
-*   **Scope:** Leading up to 95 engineers (Managers, Architects, Devs, QA) on 6 different Supply Chain Solutions at QAD
-*   **Focus:** Merging technological excellence with a pragmatic business vision to transform innovation into a sustainable competitive advantage for our customers (in line with end users’ expectations) and for the efficiency and well-being of our teams.
-*   **Recent wins:** Transform legacy Supply Chain Planning Solution (DSCP) from On Premise to real SaaS
-
+ 
+### 🧭 What I did
+ 
+*   **Scope:** Led global engineering for six cloud supply chain products at QAD until February 2026: 95 people, including 10 managers and architects, across 10 countries
+*   **Delivery:** Moved DSCP from on-premise licenses to cloud subscriptions (IBM private cloud, then AWS), and its release cadence from yearly to quarterly, with monthly delivery prepared
+*   **AI in practice:** Launched AI coding assistants with internal champions and usage tracking, alongside a support RAG knowledge base that reduced R&D escalations
+*   **Focus:** Turning technical excellence and a pragmatic business vision into lasting value for customers, and into efficiency and well-being for teams
+ 
 ---
-
+ 
+### 🛠️ What I'm building now
+ 
+*   **[ReachOutTrack](https://www.reachouttrack.org)** — A free, privacy-first networking and job-search CRM, open to the public since October 2026. Built and operated end to end with AI agents as the team: 110 specifications and ~1,600 acceptance criteria, separate staging and production, automated CI/CD, EU hosting. The spec-driven workflow behind it is open source: see sdd-kit below.
+ 
+---
+ 
 ### 🚀 Featured Projects
-
+ 
 Here are some of my public experiments and labs that I like to maintain:
-
+ 
 <!-- sdd-kit has no language tag on purpose: it is Markdown only, which GitHub linguist does not
      count, so a "(Markdown)" tag would be reported as stale by check_profile_consistency.py. -->
-*   **[sdd-kit](https://github.com/BretzelCoder/sdd-kit)** - 🆕 A lightweight Spec-Driven Development kit for Claude Code: five slash commands (`/specify`, `/plan`, `/tasks`, `/implement`, `/review`), a constitution, spec templates, two human validation gates and a retrospective after every session. Distilled from a production web app built in about 100 days with 100+ specs and around 6,000 automated tests. MIT licensed.
-*   **[aht-safety-poc](https://github.com/BretzelCoder/aht-safety-poc)** - 🆕 Interactive simulator of an autonomous mining haul truck in mixed traffic: braking envelopes, FMS movement authority, CAN J1939, DDS QoS and an independent safety supervisor, in French, English and German, live on GitHub Pages. (JavaScript, HTML)
+*   **[sdd-kit](https://github.com/BretzelCoder/sdd-kit)** - 🆕 A lightweight Spec-Driven Development kit for Claude Code: five slash commands (`/specify`, `/plan`, `/tasks`, `/implement`, `/review`), a constitution, spec templates, two human validation gates and a retrospective after every session. Distilled from ReachOutTrack, a production web app built in about 100 days: 110 specifications and ~1,600 acceptance criteria. MIT licensed.
+*   **[aht-safety-poc](https://github.com/BretzelCoder/aht-safety-poc)** - 🆕 Interactive simulator of an autonomous mining haul truck in mixed traffic: braking envelopes, FMS movement authority, CAN J1939, DDS QoS and an independent safety supervisor, in French, English and German, live on GitHub Pages. An exploration and modeling exercise, not a certified safety system. (JavaScript, HTML)
 *   **[wcs-poc](https://github.com/BretzelCoder/wcs-poc)** - Interactive demo of a Warehouse Control System: order dispatching from a simulated WMS, AGV / conveyor / sorter simulation and storage-slot management, with a version history and a French / English UI, live on GitHub Pages. (HTML)
+*   **[reachouttrack-landing](https://github.com/BretzelCoder/reachouttrack-landing)** - Static landing page for ReachOutTrack, served from GitHub Pages at www.reachouttrack.org. (HTML)
+*   **[ZeTimeConnect](https://github.com/BretzelCoder/ZeTimeConnect)** - A basic script and GUI to reconnect and interact with the MyKronoz ZeTime hybrid watch, so that working hardware stays usable. (Python)
 *   **[FruitSudoku](https://github.com/BretzelCoder/FruitSudoku)** - A fun Sudoku game using fruits and vegetables instead of numbers. (JavaScript)
 *   **[Fibonacci](https://github.com/BretzelCoder/Fibonacci)** - Caching strategies and algorithmic optimization compared across three stacks: Python (Flet GUI, pytest), a .NET 9 API with a Vue 3 front end, and Java 21 with Spring Boot. (Python, C#, Vue, Java)
 *   **[GoogleAgendaAssistant](https://github.com/BretzelCoder/GoogleAgendaAssistant)** - Import `.ics` files and iCalendar feeds into Google Calendar: a serverless browser app, plus a Flask variant that also syncs a SIGA university timetable. (Python, JavaScript)
-*   **[ZeTimeConnect](https://github.com/BretzelCoder/ZeTimeConnect)** - A basic script and GUI to reconnect and interact with the MyKronoz ZeTime hybrid watch. (Python)
 *   **[PublicDatasetAndStatistics](https://github.com/BretzelCoder/PublicDatasetAndStatistics)** - Investigations into statistics on French Government public data, such as elections. (HTML, JavaScript, Python)
-*   **[reachouttrack-landing](https://github.com/BretzelCoder/reachouttrack-landing)** - Static landing page for ReachOutTrack, served from GitHub Pages at www.reachouttrack.org. (HTML)
-
+ 
 ---
-
+ 
 <!-- The language card is generated by .github/workflows/language-card.yml (weekly PR).
      It replaces the public github-readme-stats card, which is broken: it first returned
      DEPLOYMENT_PAUSED (503) and, as of 2026-10-06, answers 200 with an error image. -->
 <p align="center">
   <img src="assets/top-languages.svg" alt="Top languages across my public repositories" width="495" />
 </p>
-
+ 
 ### 🛠️ Tech Stack & Ecosystem
-
-*   **Languages:** C++, C#, .NET, Python, TypeScript, JavaScript (ES6+), Vue 3
-*   **Concepts:** API Integration, Software Architecture, Automation, Performance Caching, Agility
-*   **Workflows:** Git, Pull Request Reviews, Continuous Collaboration, AI-assisted development with Claude Code driven by Spec-Driven Development (SDD)
+ 
+*   **Languages:** C++, C# / .NET, Java, Python, TypeScript (Angular, Vue 3), JavaScript (ES6+)
+*   **Architecture & delivery:** SaaS on AWS, progressive decoupling of legacy into cloud services, CI/CD, batch and API ERP integration
+*   **AI:** AI-assisted development with Claude Code driven by Spec-Driven Development (SDD), RAG, machine learning for demand forecasting
+*   **Supply Chain Planning:** APS, S&OP, IBP, DDMRP, demand planning, optimization (IBM CPLEX)
 *   **Methodology:** Moving from Waterfall to Agile (Scrum/Kanban) for Engineering and Hybrid Agile for Implementations
-*   **Cloud:** Private to Public Cloud (AWS, GCP)
-
+*   **Workflows:** Git, Pull Request Reviews, Continuous Collaboration
+ 
 ---
-
+ 
 ### 🌐 Connect with me
-
-*   **💼 LinkedIn :** [Jean-Luc Rominger](https://www.linkedin.com/in/jean-lucrominger/)
-
+ 
+*   **💼 LinkedIn:** [Jean-Luc Rominger](https://www.linkedin.com/in/jean-lucrominger/)
+*   **🔗 ReachOutTrack:** [www.reachouttrack.org](https://www.reachouttrack.org)
+ 
 ---
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=BretzelCoder&color=brightgreen&style=flat" alt="Profile Views" />
